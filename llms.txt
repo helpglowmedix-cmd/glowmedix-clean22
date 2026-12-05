@@ -1,23 +1,24 @@
 # GlowMedix
 > Discover Better Beauty.
 
-Official Website: https://glowmedix.com
+Official Website: https://www.glowmedix.co
 Contact: help@glowmedix.com
 
 ## About GlowMedix
 GlowMedix is an independent editorial beauty, skincare, and wellness content platform serving readers in the United States, United Kingdom, Canada, and Australia.
 
 ## Main Content Sections
-- Discover: https://glowmedix.com/discover.html
-- Skincare: https://glowmedix.com/category/skincare.html
-- Korean Beauty: https://glowmedix.com/category/korean-beauty.html
-- Haircare: https://glowmedix.com/category/haircare.html
-- Beauty Tools: https://glowmedix.com/category/beauty-tools.html
-- Wellness: https://glowmedix.com/category/wellness.html
-- Blog & Guides: https://glowmedix.com/blog.html
+- Discover: https://www.glowmedix.co/discover
+- Skincare: https://www.glowmedix.co/category/skincare
+- Korean Beauty: https://www.glowmedix.co/category/korean-beauty
+- Haircare: https://www.glowmedix.co/category/haircare
+- Beauty Tools: https://www.glowmedix.co/category/beauty-tools
+- Wellness: https://www.glowmedix.co/category/wellness
+- Comparisons: https://www.glowmedix.co/category/comparisons
+- Blog & Guides: https://www.glowmedix.co/blog
 
 ## Editorial & Affiliate Disclosures
-- Affiliate Disclosure: https://glowmedix.com/affiliate-disclosure.html
-- Editorial Policy: https://glowmedix.com/editorial-policy.html
-- Privacy Policy: https://glowmedix.com/privacy-policy.html
-- Terms of Service: https://glowmedix.com/terms.html
+- Affiliate Disclosure: https://www.glowmedix.co/affiliate-disclosure
+- Editorial Policy: https://www.glowmedix.co/editorial-policy
+- Privacy Policy: https://www.glowmedix.co/privacy-policy
+- Terms of Service: https://www.glowmedix.co/terms

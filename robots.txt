@@ -5,4 +5,4 @@ Allow: /assets/js/
 Allow: /assets/images/
 
 # Sitemap location
-Sitemap: https://glowmedix.com/sitemap.xml
+Sitemap: https://www.glowmedix.co/sitemap.xml
